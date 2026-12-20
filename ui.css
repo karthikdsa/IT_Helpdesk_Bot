@@ -1,0 +1,16 @@
+[data-testid="stSidebar"] {border-right:1px solid #e6e8f3}
+.brand {display:flex;align-items:center;gap:11px;font-size:22px;font-weight:750;letter-spacing:.03em;margin:0 0 22px}
+.brand span {display:grid;place-items:center;background:#5545d7;color:white;border-radius:12px;width:36px;height:36px;font:italic bold 28px Georgia}
+[data-testid="stSidebar"] button {border-radius:11px;justify-content:flex-start;text-align:left}
+[data-testid="stSidebar"] button[kind="primary"] {justify-content:center;min-height:44px}
+.welcome {text-align:center;margin:clamp(8px,7vh,106px) auto 32px}
+.welcome h1 {font-size:clamp(29px,4vw,40px);letter-spacing:-.045em;padding:18px 0 8px;line-height:1.15}
+.welcome p {color:#687089;font-size:16px;margin:0}
+.st-key-suggestions button {justify-content:flex-start;text-align:left;padding:19px;min-height:112px;border:1px solid #dfe2f0;border-radius:17px;box-shadow:0 3px 9px #20204806;gap:14px}
+.st-key-suggestions button:hover {background:#f8f8ff;border-color:#998cec}
+.st-key-suggestions button p {font-size:14px;color:#606880}
+.st-key-suggestions button strong {font-size:16px;color:#202440}
+.st-key-suggestions [data-testid="stIconMaterial"] {color:#5545d7;background:#efedff;border-radius:10px;padding:9px;font-size:23px}
+[data-testid="stChatInput"] {box-shadow:0 4px 22px #24274a0d;border:1px solid #dfe2f0;border-radius:18px;background:white}
+.message {white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.65}
+@media(max-width:640px){.welcome{margin:0 auto 12px}.welcome svg{height:52px}.st-key-suggestions button{min-height:72px;padding:12px}}

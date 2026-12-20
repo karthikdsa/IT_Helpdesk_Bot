@@ -1,0 +1,9 @@
+[
+  {"id":"exact-vpn","question":"What should I do about VPN error NW-809?","expected":["vpn.md#0"],"reference":"Select West, reconnect once, and send IT the timestamp if it recurs."},
+  {"id":"exact-print","question":"What does PR-42 mean and how do I fix it?","expected":["print.md#0"],"reference":"The print queue is paused. Select Resume Printing in the queue."},
+  {"id":"concept","question":"Why require MFA if I already have a password?","expected":["mfa.md#0"],"reference":"A stolen password alone is insufficient because the second factor verifies possession of a registered device."},
+  {"id":"follow-up","history":[["How can I reserve a loaner laptop?","Use Equipment > Loaners in the Service Portal. [loaner.md#0]"]],"question":"How long can I keep it and where do I return it?","expected":["loaner.md#0"],"reference":"Seven calendar days. Return the laptop to reception."},
+  {"id":"multiple","question":"Where do I reserve a loaner laptop and who approves shared mailbox access?","expected":["loaner.md#0","mail.md#0"],"reference":"Service Portal under Equipment > Loaners. A manager approves shared mailbox access."},
+  {"id":"unknown-code","question":"How do I resolve VPN error NW-999?","expected":[],"reference":""},
+  {"id":"unknown-policy","question":"How much does Northwind reimburse for home internet?","expected":[],"reference":""}
+]
